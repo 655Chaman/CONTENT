@@ -1,0 +1,9 @@
+yt-dlp
+openai-whisper
+google-generativeai
+notion-client
+python-dotenv
+tqdm
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib

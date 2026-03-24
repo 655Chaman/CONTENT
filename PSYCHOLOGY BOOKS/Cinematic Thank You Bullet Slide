@@ -1,0 +1,43 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-2.5-flash-image",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 8192,
+    "enableCodeExecution": false,
+    "enableSearchAsATool": false,
+    "responseModalities": ["IMAGE", "TEXT"],
+    "enableBrowseAsATool": false,
+    "enableAutoFunctionResponse": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "\"A dramatic, cinematic, and stylized \u0027Thank You\u0027 slide design.\n\nCore Concept: A high-contrast scene featuring a silhouetted man, dressed in a sleek, action-movie style (e.g., trench coat, suit), firing a handgun.\n\nText \u0026 Action: The text \u0027THANK YOU\u0027 should be the main focal point, rendered in a bold, impactful font (like a movie title or vintage Western poster). The bullet from the gun must visually pierce through the entire text, creating a jagged, smoky hole that begins at the first letter (\u0027T\u0027) and exits completely through the last letter (\u0027U\u0027).\n\nStyle: The overall aesthetic should be \"filmy\" (cinematic/dramatic). Use a dark, moody color palette with strong backlighting and lens flare. Incorporate dynamic elements like smoke trails, muzzle flash, and flying debris to emphasize the action.\n\nIntended Use: High-resolution image suitable for a PowerPoint presentation slide.\"\n",
+      "role": "user",
+      "tokenCount": 198
+    }, {
+      "text": "Here\u0027s that dramatic \"Thank You\" slide design you requested: ",
+      "role": "model",
+      "finishReason": "IMAGE_SAFETY",
+      "tokenCount": 16,
+      "parts": [{
+        "text": "Here\u0027s that"
+      }, {
+        "text": " dramatic"
+      }, {
+        "text": " \"Thank You\""
+      }, {
+        "text": " slide design you requested"
+      }, {
+        "text": ": "
+      }]
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "applets": [{
+    "lastAccessTime": "2025-11-09T05:04:55.012044Z",
+    "firstAccessTime": "2025-10-26T03:27:15.239749Z",
+    "source": {
+      "drive": {
+        "resourceId": "1bIGgHnaCiMi16QA0HswLfYxe5kYLcnNf",
+        "revisionId": "0BzKfBldzcIhHaVk3RWNLbnRIbFpqTGlYUmI4YmhnTGFTZ1JnPQ"
+      }
+    },
+    "name": "Email Finder AI",
+    "description": "An intelligent web application that uses AI to find and validate potential email addresses based on a person\u0027s name and company domain. It provides a list of common email formats and checks for syntactical validity."
+  }]
+}
